@@ -125,3 +125,29 @@ The hardware test confirmed successful AXI communication, FIFO data storage, seq
 ECE 520/L - System-on-Chip Design
 
 Lab 4: Custom AXI-Lite IP
+
+## Project Demonstration
+
+### 16-Bit Multiplier Simulation
+
+![Multiplier Waveform](images/multiplier_waveform.png)
+
+### Zynq SoC Block Design
+
+![Block Design](images/block_design.png)
+
+### AXI Memory Address Map
+
+![Address Map](images/address_map.png)
+
+### Multiplier Hardware Verification
+
+![Multiplier Results](images/multiplier_results.png)
+
+### BRAM Storage Verification
+
+![BRAM Results](images/bram_results.png)
+
+### FIFO Hardware Verification
+
+![FIFO Results](images/fifo_results.png)
